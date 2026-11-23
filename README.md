@@ -23,6 +23,10 @@ A curated collection of standalone, physical-keyboard-optimized applications and
       <td>Flashcard study app with full AnkiWeb media sync, physical shortcuts &amp; OLED theme</td>
     </tr>
     <tr>
+      <td><b><a href="https://github.com/warumpas-ops/musicbb">MusicBB</a></b></td>
+      <td>Minimalist Hi-Fi offline music player with Space Grotesk, permanent art &amp; vector controls</td>
+    </tr>
+    <tr>
       <td><b><a href="https://github.com/warumpas-ops/podbb">PodBB</a></b></td>
       <td>Native podcast aggregator &amp; player built for physical navigation</td>
     </tr>
