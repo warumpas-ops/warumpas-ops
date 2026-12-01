@@ -1,3 +1,4 @@
+import html
 import json
 import math
 import os
@@ -89,6 +90,8 @@ def generate_starfield_for_band(y0, y1):
         sx = (i * 173 + 19) % (W - 12) + 6
         sy = (i * 109 + 11) % (TOTAL_H - 24) + 8
         if y0 <= sy < y1:
+            if 32 <= sx <= 600 and 45 <= sy <= 145:
+                continue
             ly = sy - y0
             op = 0.28 + (i % 4) * 0.14
             col = "#fef3c7" if (i % 7 == 0) else "#cbd5e1"
@@ -100,7 +103,11 @@ def generate_starfield_for_band(y0, y1):
         sy = (i * 131 + 17) % (TOTAL_H - 36) + 12
         if 645 <= sx <= 785 and 10 <= sy <= 150:
             continue
+        if 32 <= sx <= 600 and 45 <= sy <= 145:
+            continue
         if y0 <= sy < y1:
+            if 32 <= sx <= 600 and 45 <= sy <= 145:
+                continue
             ly = sy - y0
             if 164 <= sy < 484 and 44 <= sx <= 776:
                 out.append(f'<rect x="{sx}" y="{ly}" width="1.5" height="1.5" fill="#94a3b8" opacity="0.25"/>')
@@ -229,8 +236,8 @@ def generate_rows():
   <line x1="40.5" y1="0" x2="40.5" y2="{ROW_H}" stroke="#334155"/>
   <line x1="{W-40.5}" y1="0" x2="{W-40.5}" y2="{ROW_H}" stroke="#334155"/>
   {divider}
-  <text x="56" y="20" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">{name}</text>
-  <text x="175" y="20" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">{desc}</text>
+  <text x="56" y="20" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">{html.escape(name)}</text>
+  <text x="175" y="20" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">{html.escape(desc)}</text>
   <text x="{W-68}" y="20" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">↗</text>
 </svg>
 '''

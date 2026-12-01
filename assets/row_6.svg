@@ -35,6 +35,6 @@
   <line x1="779.5" y1="0" x2="779.5" y2="32" stroke="#334155"/>
   <line x1="52" y1="0.5" x2="768" y2="0.5" stroke="#1e293b" stroke-opacity="0.85"/>
   <text x="56" y="20" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">NoteVault</text>
-  <text x="175" y="20" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Minimalist monotone note-taking vault with SD sync & task details</text>
+  <text x="175" y="20" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Minimalist monotone note-taking vault with SD sync &amp; task details</text>
   <text x="752" y="20" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">↗</text>
 </svg>
