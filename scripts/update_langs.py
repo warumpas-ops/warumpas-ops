@@ -207,7 +207,7 @@ def generate_top():
   <path d="M 40 {TOP_H} L 40 154 L {W-40} 154 L {W-40} {TOP_H}" fill="#070c1b" fill-opacity="0.62" stroke="#334155" stroke-width="1"/>
 </svg>
 '''
-    with open(os.path.join(ASSETS_DIR, "sky_top.svg"), "w", encoding="utf-8") as f:
+    with open(os.path.join(ASSETS_DIR, "banner_top.svg"), "w", encoding="utf-8") as f:
         f.write(svg)
 
 def generate_rows():
@@ -241,7 +241,7 @@ def generate_rows():
   <text x="{W-68}" y="20" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">↗</text>
 </svg>
 '''
-        with open(os.path.join(ASSETS_DIR, f"row_{i}.svg"), "w", encoding="utf-8") as f:
+        with open(os.path.join(ASSETS_DIR, f"app_{i}.svg"), "w", encoding="utf-8") as f:
             f.write(svg)
 
 def fetch_langs():
@@ -316,7 +316,7 @@ def generate_bottom():
   {"".join(legend)}
 </svg>
 '''
-    with open(os.path.join(ASSETS_DIR, "sky_bottom.svg"), "w", encoding="utf-8") as f:
+    with open(os.path.join(ASSETS_DIR, "banner_bottom.svg"), "w", encoding="utf-8") as f:
         f.write(svg)
 
 if __name__ == "__main__":
