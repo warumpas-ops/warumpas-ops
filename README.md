@@ -56,6 +56,10 @@ A curated collection of standalone, physical-keyboard-optimized applications and
 ---
 
 <p align="center">
+  <img src="./langs.svg" alt="Most Used Languages" />
+</p>
+
+<p align="center">
   <a href="https://ko-fi.com/warumpas">
     <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" />
   </a>
