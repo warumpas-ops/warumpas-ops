@@ -11,6 +11,7 @@
   <div><a href="https://github.com/warumpas-ops/cosmos-bb10"><img src="./assets/app_8.svg" width="100%" alt="Cosmos" /></a></div>
   <div><a href="https://github.com/warumpas-ops/gymbb"><img src="./assets/app_9.svg" width="100%" alt="GymBB" /></a></div>
   <div><a href="https://github.com/warumpas-ops/dropbb"><img src="./assets/app_10.svg" width="100%" alt="DropBB" /></a></div>
+  <div><a href="https://github.com/warumpas-ops/stepbb"><img src="./assets/app_11.svg" width="100%" alt="StepBB" /></a></div>
   <div><a><img src="./assets/banner_bottom.svg" width="100%" alt="Most Used Languages" /></a></div>
 </div>
 
